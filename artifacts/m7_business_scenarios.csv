@@ -1,0 +1,12 @@
+strategy,effectiveness_pct,contacts,targeted_late_orders,gross_value_brl,contact_cost_brl,net_value_brl,break_even_pct
+Do Nothing,0,0,0,0.0,0.0,0.0,
+Logistic Regression,5,1363,343,171.5,681.5,-510.0,19.87
+Logistic Regression,10,1363,343,343.0,681.5,-338.5,19.87
+Logistic Regression,20,1363,343,686.0,681.5,4.5,19.87
+Logistic Regression,30,1363,343,1029.0,681.5,347.5,19.87
+Logistic Regression,50,1363,343,1715.0,681.5,1033.5,19.87
+Simple Rule,5,1363,66,33.0,681.5,-648.5,103.26
+Simple Rule,10,1363,66,66.0,681.5,-615.5,103.26
+Simple Rule,20,1363,66,132.0,681.5,-549.5,103.26
+Simple Rule,30,1363,66,198.0,681.5,-483.5,103.26
+Simple Rule,50,1363,66,330.0,681.5,-351.5,103.26

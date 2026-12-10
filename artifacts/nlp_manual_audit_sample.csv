@@ -1,0 +1,77 @@
+﻿sample_category,review_id,review_score,review_comment_message,non_delivery,late_delivery,product_quality,customer_service,unclassified,manual_correct,manual_true_theme,manual_notes
+non_delivery,98cb51749a3bcf750ccbdfec2a2f9f13,1,não recebi nada ate agora,True,False,False,False,False,,,
+non_delivery,436e9da2a75eb6d50db3cac5037a81a6,1,O produto não foi entregue completamente faltou o principal mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm,True,False,False,False,False,,,
+non_delivery,aaeb804fe1828db8cc3d8b52ec38a1fa,1,Até hoje não recebi meu produto e nem uma resposta sobre o ressarcimento.Aguardo uma solução para que eu continue a comprar com o stark.,True,False,False,False,False,,,
+non_delivery,4313c344979e0c3ec514e3eadb56e3cb,2,Comprei 2 mochilas de rodinhas solicitei a devoluçao de 1 ate agora nao tive resposta pra fazer a postagem pros correios sem contar que nao recebi o meu produto do cabelo o matizador,True,False,False,False,False,,,
+non_delivery,a492b3efc47eb9096c41de9d772cc4f3,1,Ainda não recebi,True,False,False,False,False,,,
+non_delivery,fb2eb97c5d934700be096df6627b08da,1,"Meu produto não chegou até hoje, e preciso dele para sábado, sem falta. Ou seja, a entrega precisa ser feita até sexta feira, dia 27/10/2017.",True,False,False,False,False,,,
+non_delivery,3ae70fba568c6afee646d1f5894d0bdc,2,"efetuei a compra de dois (02) toner e recebi somente 01. Já comuniquei a empresa que emitiu a nota fiscal, estou aguardando a resposta.",True,False,False,False,False,,,
+non_delivery,29c74474643d8ac2169a770377c41230,1,Meu produto não chegou,True,False,False,False,False,,,
+non_delivery,46feea4d6bffdf8df00023dac5e611e7,1,"O produto não foi entregue em minha residência, tendo eu, que disponibilizar de tempo para ir ao correio retirar o produto.
+
+muito Obrigada.
+Rosana",True,False,False,False,False,,,
+non_delivery,7e77ca656c70c554cede9c0d2aeed151,1,"Espero que chegue o produto estou aguardando , ainda não chegou.",True,False,False,False,False,,,
+late_delivery,745665420924b9163759ddbdb28a7fb2,1,Prazo longo e ainda atraso na entrega. Até o momento não recebi o produto e não tenho uma satisfação do que realmente está havendo. Segundo correio o produto ainda não chegou ao destino.,True,True,False,False,False,,,
+late_delivery,2caddd407fc1d84f1eb3b79641071af2,1,"A cadeira chegou fora do prazo e ainda por cima veio com inúmeros defeitos, tecido do encosto rasgado, base de proteção das rodas rasgadas, roda travando, fora aos inúmeros arranhados espalhados.",False,True,False,False,False,,,
+late_delivery,7d81592881b86d6ba09e4e5ae954a59d,1,"Chegou o produto atrasado, faltando outro. Falta chegar os demais. O cliente está zangado.",False,True,False,False,False,,,
+late_delivery,4355e137979367efc4e3a38e2f72bc6f,1,"O produto demorou a ser enviado. Quando foi, a encomenda extraviou. Era pra presente.",False,True,False,False,False,,,
+late_delivery,c85afda1c8b28f286e6bd96b0dada99f,1,Fiz uma compra em janeiro e ainda não recebi. Nenhuma explicação sobre o atraso.,True,True,False,False,False,,,
+late_delivery,889a749fd6a0f84073b53da01122fe3a,1,como posso avaliar o produto? só posso avaliar o tempo de entrega que por sinal está atrasado.,False,True,False,False,False,,,
+late_delivery,a94eee8faad95408cd413c7cd3d1caa0,1,demora na entrega .,False,True,False,False,False,,,
+late_delivery,350e4b450fe67e009abfdcfd6e172e13,1,"Demora pra envio e ainda não chegou, problema pra despachar e tbm pra envio da parte dos correios",True,True,False,False,False,,,
+late_delivery,3d343f69ae2605d26202208f7df10373,1,"Preço do frente abusivo, prazo de entrega demorado e confuso, disseram que era pra eu cancelar a compra por problemas na entrega e dias depois entregaram o produto.",False,True,False,False,False,,,
+late_delivery,eab7106bca279a56547045b4ba5b175c,1,"preciso do produto quero um retorno ou vou cancelar a compra..
+muita demora",False,True,False,False,False,,,
+product_quality,8f451e1cf55dd3f4a5c6e9607a07c561,2,"Bom vendedor , porém foi entregue um produto diferente da compra efetuada.",False,False,True,False,False,,,
+product_quality,ea13f408f9f91e78274f1caa2c9663d2,1,"Produto chegou quebrado, ficaram de trocar",False,False,True,False,False,,,
+product_quality,bd287b6ab5b5f61aef577ebedf7e789d,1,Solicitei a devolução. ferramentas com pontos de ferrugem e uma serra danificada.,False,False,True,False,False,,,
+product_quality,4209ad469741bc0df8f87d74bb68b89e,2,recomendo a loa pois cumpriu o prazo certinho mas o produto é muito ruim...pessima qualidade.,False,False,True,False,False,,,
+product_quality,16a6067a9333f9d5db0ad43ea925f272,2,Produto veio com defeito no motor do relógio.,False,False,True,False,False,,,
+product_quality,0469d701e16bd63c4db659deb3ff87e0,2,obs. tenho um outro produto que comprei com vcs é vai fazer um mês que recebe o produto com defeito e até hoje não fizeram a troca do produto,False,False,True,False,False,,,
+product_quality,8e8a9a3c6c30764f232a6efa06613b4e,1,Recebi o produto errado!,False,False,True,False,False,,,
+product_quality,2e44ced94d422c1b429b7a713e624c21,1,Os produtos que me mandaram foram replicas do que eu solicitei. Produtos de péssima qualidade!!!,False,False,True,False,False,,,
+product_quality,8cd44fff71d4d748c368b5458409744c,1,Produto veio com defeito. Mandei email solicitando a devolução do produto e a lannister me pediu para que eu entrasse em contato com o lojista. Fiz isto mas o lojista nao respondeu.,False,False,True,False,False,,,
+product_quality,7309654bbc4d018d01bbeb8d7d512f03,1,Quero trocar e não está carregando meu tablete e está c defeito,False,False,True,False,False,,,
+customer_service,d9a6731c1ff68633853c4998ca94af3d,1,"Não foi uma boa experiência. Não consigo contato com vocês. E vou esta cancelando o pagamento, caso não entrem em contato.",False,False,False,True,False,,,
+customer_service,9b7baa246285f600e6ef22486099f29e,1,"Boa tarde, 
+As cadeiras vieram com defeitos, braços arranhados e encosto manchado! E a lannister não responde e-mails! Vergonhoso!!",False,False,False,True,False,,,
+customer_service,8c46cb6609ec2ffd67012f5167c960a5,1,"ENTREGARAM O PRODUTO ERRADO (DIFERENTE DO ANUNCIADO) E COM DEFEITO!!!
+
+NÃO CONSIGO CONTATO COM A lannister POIS A VENDA FOI FEITA ""POR UM PARCEIRO""...
+
+JÁ ENVIEI MENSAGENS E NADA!!!!
+
+E AGORA??",False,False,True,True,False,,,
+customer_service,d142bde4a4b7698a2713538cf9bd2057,1,"Já fiz varias solicitações de devolução, sem retorno.
+Aguardo.",False,False,False,True,False,,,
+customer_service,f2d5d65d51b46f123bd3b21c183e690c,1,"Cancelei o pedido no site, sem sucesso, pois o site alegava estar fora do ar. Depois, tentei recusar a entrega do correio, e o entregador também não aceitou. Agora, sem retorno a respeito da devolução",False,False,False,True,False,,,
+customer_service,1e39301e37ad6658793dfe56c6e0c077,1,produto atrasado sem resposta da loja,False,True,False,True,False,,,
+customer_service,dbf78eb5345c4b811419952df0d29b33,1,"Entrega não realizada, sem nenhun atendimento útil que nos informassem quando a entrega será feita, 100% de descaso e completa falta de comprometimento. Protocolos abertos sem resposta alguma. Nota 0!",False,False,False,True,False,,,
+customer_service,237141a00715b8bf1ee7b33e8a0d1441,1,"Demora em tirar nota fiscal, sem retorno da situação da compra!",False,True,False,True,False,,,
+customer_service,9836cfc0e6dd9785e4bb0fcdcd2af7a2,1,"Comprei duas bonecas baby kiss Sid nil dia 07/12/17 e eles entregaram somente 1 boneca ,não veio junto nota fiscal,caixa amassada e também não consigo contato com a lannister o telefone só da ocupado",False,False,False,True,False,,,
+customer_service,ebc04b1e186dd7dbd617fc6d8e35b977,1,"Não consigo contato com o 0800, enviei mensagem comunicando mas não me responderam. 
+
+Produto com defeito",False,False,True,True,False,,,
+unclassified,3ee8556f8cd3dd292d0ca2e9711c99f0,2,"Rastreio falho,produto ficou parado na postagem.",False,False,False,False,True,,,
+unclassified,37586b3330624a9a18633d80fc32b830,1,Não entrega os produtos pelo correios,False,False,False,False,True,,,
+unclassified,892178fd4fe12fa030f5150314687eef,1,a compra foi cancelada,False,False,False,False,True,,,
+unclassified,0c0e3a42de61c6cabc62e0b0c061fea2,1,A imagem mostrava o produto original mas recebi o de qualidade inferior,False,False,False,False,True,,,
+unclassified,86adf80f185cb0b6c9e61e2b9e9bb0c4,1,"Simplesmente recebi um produto na cor errada, no modelo errado do comprado, barulho de peças miúdas soltas dentro dele, além de ter a tensão errada, 220V.
+Portanto não veio o produto que foi comprado",False,False,False,False,True,,,
+unclassified,8c3a4d5390b2ccf084b413054dbaa3a0,2,Recomendaria se não tivesse pressa para receber o produto no quesito entrega esta perdendo feio para concorrência uma loja desse porte se enrrolar tanto p fazer uma entrega tem q agilizar essa parte.,False,False,False,False,True,,,
+unclassified,3078189c4859c91413f9ac90deae7d2a,1,"como uma empresa que se preste a fornecer uma mercadoria de marca internacional, de alto valor agregado e não se dão ao mínimo do trabalho de verificar se o mesmo esta funcionando. respondam a pergunt",False,False,False,False,True,,,
+unclassified,fa58c1cc692cdd5e4d378ff443b587f4,1,Regular,False,False,False,False,True,,,
+unclassified,ce770c1287ea78ef3cf11e4a461ea50e,1,Chegou meu pedido incompleto,False,False,False,False,True,,,
+unclassified,f18d85c64e0adf56248fdecb3abaa158,2,"Tive que retirar no correio, total desconforto",False,False,False,False,True,,,
+unclassified,0adb024a177058e12ac896e9cc3dc8f5,1,"Pedi o cancelamento do produto no mesmo dia da compra e não fui atendido, então ou a targaryen age de má fé ou tem funcionários incompetentes...",False,False,False,False,True,,,
+unclassified,7399485c587f93d560a295541e0c8cb1,1,"Estou em processo de devolução. Esperei mais de dois meses para receber uma mochila da Kipling. O modelo não é o que eu comprei, não é original é falso e não foi targaryen que me vendeu foi Gaste Pouco",False,False,False,False,True,,,
+unclassified,eacd72e18cfbf78bac35cc55d9c6109b,1,"Fiz uma compra na loja paguei pelo frete para receber o produto na minha casa, e não ter que pegar nos correios, se eu quisesse buscar o produto compraria em uma loja física",False,False,False,False,True,,,
+unclassified,f1abcda3ee813520e8e0f941a7bc0a52,1,Meu produto foi cancelado sem eu solicitar,False,False,False,False,True,,,
+unclassified,e74dfb84ac092e19ccba38ed93ee0554,1,"Cliente consegue efetuar a compra pelo site da lannister e o produto não tem disponibilidade. Se não tem em estoque, deixe bloqueado a compra no site.",False,False,False,False,True,,,
+unclassified,b9326e8616bfd6040691de0f511a919e,1,"A entrega até o presente não ocorreu e já abri chamado no reclame aqui e ninguém me retorna ao meu ver uma grande falta de respeito com o cliente .
+Aguardo retorno urgente",False,False,False,False,True,,,
+unclassified,7524626271d4bc0dada15bd0a1bbfc57,1,Comprei para minha filha ela super na expectativa é não chega nunca...todo dia me pergunta quando vai chegar e não sei mais o que respondo,False,False,False,False,True,,,
+unclassified,430a6784d4ac5da45646dc91267a8b68,1,"Tive que entrar em contato com a empresa pra receber meu produto, nunca mais compro nesse formato, a stark resolveu rifar seu site e quem espera a boa vontade da entrega é o consumidor!",False,False,False,False,True,,,
+unclassified,e7555265a6b87e47698adad30232bd19,1,comprei a chave canivete onde diz no anuncio que é para alarme original e quando chegou a mesma era para alarme positron ou seja propaganda enganosa.,False,False,False,False,True,,,
+unclassified,a9c2c1a6bddb7730eda1342376aead72,1,"Produto não condiz com o especificado no anuncio, produto não original sendo que promete ser da Matel,hasbro.",False,False,False,False,True,,,
